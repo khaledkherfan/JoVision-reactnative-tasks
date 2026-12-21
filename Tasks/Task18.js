@@ -20,10 +20,10 @@ function Task18() {
   return (
     <View style={styles.container}>
       {isLoading ? (
-        <>
+        <View>
           <ActivityIndicator size="large" color="blue" />
           <Text style={styles.text}>Loading...</Text>
-        </>
+        </View>
       ) : (
         <Text style={styles.text}>Khaled Kherfan</Text>
       )}
