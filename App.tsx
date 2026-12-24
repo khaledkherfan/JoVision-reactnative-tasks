@@ -6,7 +6,8 @@
 // import Task21 from './Tasks/Task21';
 // import Task22 from './Tasks/Task22';
 // import Task23 from './Tasks/Task23';
-import Task24 from './Tasks/Task24';
+// import Task24 from './Tasks/Task24';
+import Task25 from './Tasks/Task25';
 
 function App() {
   return (
@@ -18,7 +19,8 @@ function App() {
     // <Task21 />
     // <Task22 />
     // <Task23 />
-    <Task24 />
+    // <Task24 />
+    <Task25 />
   );
 }
 
