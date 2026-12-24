@@ -8,9 +8,9 @@ import {
 } from 'react-native';
 
 const images = [
-  require('../Resources/1.png'),
-  require('../Resources/2.png'),
-  require('../Resources/3.png'),
+  require('../Resources/Task27/1.png'),
+  require('../Resources/Task27/2.png'),
+  require('../Resources/Task27/3.png'),
 ];
 
 function Task27() {
