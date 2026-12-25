@@ -1,4 +1,3 @@
-
 import { useRef, useState } from 'react';
 import {
   View,
@@ -43,14 +42,12 @@ function Task31() {
     );
   };
 
-  // Remove an image
   const removeImage = (id) => {
     setImages((currentImages) =>
       currentImages.filter((image) => image.id !== id)
     );
   };
 
-  // Duplicate an image immediately after the original
   const duplicateImage = (id) => {
     setImages((currentImages) => {
       const index = currentImages.findIndex(
