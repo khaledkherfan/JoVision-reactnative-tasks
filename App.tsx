@@ -24,7 +24,9 @@
 
 // import Task39 from './Tasks/Task39';
 
-import Task40 from './Tasks/Task40';
+// import Task40 from './Tasks/Task40';
+
+import Task41 from './Tasks/Task41';
 
 import { Provider } from 'react-redux';
 import store from './Redux/store';
@@ -58,9 +60,14 @@ function App() {
     //   <Task39 />
     // </Provider>
 
+    // <Provider store={store}>
+    //   <Task40 />
+    // </Provider>
+
     <Provider store={store}>
-      <Task40 />
+      <Task41 />
     </Provider>
+
   );
 }
 
