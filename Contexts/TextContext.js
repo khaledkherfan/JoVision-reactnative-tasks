@@ -1,3 +1,6 @@
 import { createContext } from 'react';
-const TextContext = createContext(null);
+const TextContext = createContext({
+  sharedText: '',
+  setSharedText: () => {},
+});
 export default TextContext;
